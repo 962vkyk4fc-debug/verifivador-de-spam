@@ -1,0 +1,1 @@
+# verifivador-de-spam
